@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>لوحة التحكم | تعافي</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="app-body">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand sidebar-brand" href="dashboard.html"
+          ><span class="brand-mark">ت</span
+          ><span>تعافي<small>مساحة الأسرة</small></span></a
+        >
+        <div class="side-label">القائمة الرئيسية</div>
+        <a class="side-link" href="dashboard.html" data-page="dashboard"
+          >▦ <span>لوحة التحكم</span></a
+        ><a class="side-link" href="children.html" data-page="children"
+          >♧ <span>أطفالي</span></a
+        ><a class="side-link" href="assessment.html" data-page="assessment"
+          >◷ <span>التقييم</span></a
+        ><a class="side-link" href="recovery-plan.html" data-page="plan"
+          >✦ <span>خطة التعافي</span></a
+        ><a class="side-link" href="activities.html" data-page="activities"
+          >✿ <span>مركز الأنشطة</span></a
+        ><a class="side-link" href="reports.html" data-page="reports"
+          >▤ <span>التقارير</span></a
+        >
+        <div class="side-bottom">
+          <a class="side-link" href="index.html"
+            >↪ <span>العودة للموقع</span></a
+          >
+        </div>
+      </aside>
+      <main class="app-main">
+        <header class="topbar">
+          <button class="mobile-menu" id="menuToggle" aria-label="فتح القائمة">
+            ☰
+          </button>
+          <div>
+            <span class="muted small">مساحة الأسرة</span>
+            <h1 class="topbar-title" id="pageTitle">لوحة التحكم</h1>
+          </div>
+          <div class="topbar-user">
+            <span class="avatar">أ</span
+            ><span id="parentDisplay">ولي الأمر</span
+            ><a class="text-link" href="index.html" title="تسجيل الخروج"
+              >خروج</a
+            >
+          </div>
+        </header>
+        <div class="page-content" data-current="dashboard">
+          <section class="welcome-row">
+            <div>
+              <span class="eyebrow" id="today"></span>
+              <h2>مرحبًا، <span id="welcomeName">أحمد</span> 👋</h2>
+              <p class="muted">إليك نظرة سريعة على رحلة أسرتك هذا الأسبوع.</p>
+            </div>
+            <a class="btn btn-primary" href="children.html">+ إضافة طفل</a>
+          </section>
+          <div class="child-selector card">
+            <div class="child-avatar">👦</div>
+            <div class="grow">
+              <strong class="kid-name"></strong
+              ><small class="muted kid-age"></small>
+            </div>
+            <a class="text-link" href="children.html">تغيير الطفل ←</a>
+          </div>
+          <section class="stats-grid three" id="stats"></section><section class="dashboard-grid">
+            <article class="card"><h3>الرسومات البيانية</h3><div id="chart"></div></article><article class="card insight-card">
+              <span class="insight-icon">💡</span>
+              <h3>ملاحظة هذا الأسبوع</h3>
+              <p>
+                جربوا
+                تخصيص وقت للقراءة أو اللعب معًا.
+              </p>
+              <a class="text-link" href="activities.html"
+                >اكتشف أنشطة مناسبة ←</a
+              >
+            </article>
+          </section>
+          <section class="card tasks-card">
+            <div class="card-heading">
+              <div>
+                <h3>خطوات اليوم</h3>
+                <p class="muted small">مهام صغيرة تصنع فرقًا</p>
+              </div>
+              <a href="recovery-plan.html" class="text-link"
+                >عرض الخطة كاملة ←</a
+              >
+            </div>
+            <div class="task-list">
+              <label class="task-item"
+                ><input type="checkbox" class="task-check" /><span
+                  class="task-check-ui"
+                ></span
+                ><span class="task-emoji">📚</span
+                ><span class="grow"
+                  ><strong>قراءة قصة لمدة 15 دقيقة</strong
+                  ><small>نشاط هادئ قبل النوم</small></span
+                ><span class="task-time">15 دقيقة</span></label
+              ><label class="task-item"
+                ><input type="checkbox" class="task-check" /><span
+                  class="task-check-ui"
+                ></span
+                ><span class="task-emoji">⚽</span
+                ><span class="grow"
+                  ><strong>اللعب أو الحركة خارج المنزل</strong
+                  ><small>وقت نشط بعيدًا عن الشاشة</small></span
+                ><span class="task-time">30 دقيقة</span></label
+              ><label class="task-item"
+                ><input type="checkbox" class="task-check" /><span
+                  class="task-check-ui"
+                ></span
+                ><span class="task-emoji">💬</span
+                ><span class="grow"
+                  ><strong>وقت حوار مع الأسرة</strong
+                  ><small>اختاروا موضوعًا ممتعًا</small></span
+                ><span class="task-time">10 دقائق</span></label
+              >
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script></body>
+</html>
